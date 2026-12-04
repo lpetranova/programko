@@ -42,6 +42,8 @@ body {
   position: absolute;
   left: 50%;
   transform: translateX(-50%);
+  top: 50%;
+  transform: translate(-50%, -50%);
 }
 
 #bag {
@@ -177,18 +179,19 @@ h1 {
   text-align: left;
 }
 
-#navigation p:first-child {
+#first {
   font-size: 28px;
+  color: #5c1621;
+  font-family: "Yocks";
   font-weight: bold;
   margin-bottom: 5px;
 }
 
-#navigation p {
+#notfirst {
   font-family: "Yocks";
   font-size: 16px;
   font-weight: bold;
   color: #5c1621;
-  margin: 8px;
 }
 
 #logofooter {
@@ -205,19 +208,19 @@ h1 {
   text-align: right;
 }
 
-#relevantinformation p:first-child {
+#first {
   font-size: 28px;
   font-weight: bold;
   margin-bottom: 5px;
 }
 
-#relevantinformation p {
+#notfirst p {
   font-family: "Yocks";
   font-size: 16px;
   letter-spacing: 1px;
   font-weight: bold;
   color: #5c1621;
-  margin: 8px;
+  margin: 2px 0;
 }
 
 #copyright {
@@ -232,10 +235,13 @@ h1 {
   margin: 0;
 }
 
-#navigation p:not(:first-child) {
+#notfirst {
   cursor: pointer;
 }
+#notfirst p:hover {
+  color: #982433;
+}
 
-#relevantinformation p:not(:first-child) {
-  cursor: pointer;
+a {
+  text-decoration: none;
 }

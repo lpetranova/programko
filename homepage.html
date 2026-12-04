@@ -9,11 +9,11 @@
   <body>
     <header id="hlavicka">
     <nav>
-      <span>About us</span>
+      <a href="aboutus.html"><span>About us</span></a>
       <span>Shop</span>
       <span>Contact</span>
     </nav>
-    <img src="logo.png" alt="logo" id="logo" />
+    <a href="homepage.html"><img src="logo.png" alt="logo" id="logo" /></a>
     <img src="bag.png" alt="Your cart" id="bag" />
     <span>Bag</span>
   </header>
@@ -44,19 +44,23 @@
     </div>
     <footer id="pata">
     <div id="navigation">
-      <p>Navigation</p>
-      <p>Home</p>
-      <p>About Us</p>
-      <p>Shop</p>
-      <p>Contact</p>
+      <p id="first">Navigation</p>
+      <div id="notfirst">
+        <a href="homepage.html"><p>Home</p></a>
+        <a href="aboutus.html"><p>About Us</p></a>
+        <p>Shop</p>
+        <p>Contact</p>
+      </div>
     </div>
     <div id="logofooter">
         <img src="logo.png" alt="logo">
     </div>
     <div id="relevantinformation">
-      <p>Relevant Information</p>
+      <p id="first">Relevant Information</p>
+      <div id="notfirst">
       <p>+421 255 455</p>
       <p>RedLine@heels.sk</p>
+      </div>
     </div>
     <p id="copyright">© 2026 Lenka Petránová. All rights reserved.</p>
   </footer>
