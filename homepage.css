@@ -1,0 +1,163 @@
+@font-face {
+  font-family: "Yocks";
+  src: url("fonts/Yocks-Regular.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  margin: 0;
+  background-color: #fbf4ee;
+}
+
+#hlavicka {
+  width: 100%;
+  height: 80px;
+  background-color: #f8e9df;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 14.4px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+#hlavicka nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+#hlavicka span {
+  font-family: "Yocks";
+  font-weight: bold;
+  font-size: 14px;
+  color: #5c1621;
+  cursor: pointer;
+}
+
+#logo {
+  width: 90px;
+  height: auto;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+#bag {
+  width: 23px;
+  height: auto;
+  margin-left: auto;
+  margin-right: 8px;
+}
+
+#hlavicka span:hover {
+  color: #982433;
+}
+
+#logo:hover {
+  cursor: pointer;
+}
+
+#bag:hover {
+  cursor: pointer;
+}
+
+#uvod {
+  position: relative;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+#uvodnyobrazok {
+  width: 100%;
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+
+#uvodnytext {
+  position: absolute;
+  top: 10%;
+  left: 5%;
+  width: 30%;
+  text-align: center;
+}
+
+h1 {
+  color: #fbf4ee;
+  font-family: "Yocks";
+  font-size: 88px;
+  font-weight: bold;
+  line-height: 1;
+  margin-bottom: 32px;
+}
+
+#shop {
+  background-color: #5c1621;
+  color: #fbf4ee;
+  font-size: 16px;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 64px;
+  font-family: "Yocks";
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#shop:hover {
+  background-color: #982433;
+}
+
+#rychlaponuka {
+  margin: 0;
+  padding: 0;
+  background-color: #fbf4ee;
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  box-sizing: border-box;
+}
+#topanky1 {
+  background-color: #f8e9df;
+  width: 30%;
+  height: 400px;
+  padding: 10px 10px;
+  margin: 20px;
+}
+#topanky1 img {
+  width: 100%;
+  height: 400px;
+  object-fit: contain;
+  display: block;
+  transition: 0.3s;
+}
+
+#topanky1 img:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+#shop1 {
+  position: absolute;
+  bottom: 2%;
+  left: 3%;
+  width: 30%;
+  text-align: center;
+  background-color: #fbf4ee;
+  color: #5c1621;
+  font-size: 24px;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 64px;
+  font-family: "Yocks";
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#shop1:hover {
+  background-color: #ffffff;
+}
